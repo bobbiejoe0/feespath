@@ -78,7 +78,9 @@ function renderPlan(p) {
   const t = p.totals;
   const gapFree = t.gap === 0;
   const first = p.semesters.find((s) => s.gap > 0);
-  const verdict = gapFree
+  const verdict = !(t.cost > 0)
+    ? `<p class="verdict">Enter your <strong>fees per session</strong> and <strong>living costs</strong> above, then build your plan to see where the money runs out.</p>`
+    : gapFree
     ? `<p class="verdict">Your sources cover the whole course. You finish with about <strong>${money(t.savingsLeft)}</strong> still saved.</p>`
     : `<p class="verdict bad">The money runs out in <strong>Year ${first.year}, Semester ${first.semester}</strong>. Over the whole course you are short by <strong>${money(t.gap)}</strong>. See <a href="#compare">Compare</a> for what closes it.</p>`;
   const rows = p.semesters.map((s) => `<tr>
