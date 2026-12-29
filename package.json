@@ -1,0 +1,15 @@
+{
+  "name": "feespath",
+  "version": "0.1.0",
+  "description": "Plan how to pay for university in Nigeria: semester funding plan, NELFUND checklist and repayment estimate, scholarship matcher.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve -l 5173 ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

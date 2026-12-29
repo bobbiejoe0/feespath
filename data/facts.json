@@ -1,0 +1,54 @@
+{
+  "lastVerified": "2026-12-29",
+  "nelfund": {
+    "siteUrl": "https://nelf.gov.ng/",
+    "applyUrl": "https://portal.nelf.gov.ng/auth/login",
+    "faqUrl": "https://nelf.gov.ng/faq",
+    "upkeepMonthly": 20000,
+    "upkeepNote": "NELFUND said on 31 Mar 2026 that the upkeep allowance remains ₦20,000 a month (not ₦25,000). You only get upkeep if you apply for institutional charges and upkeep together.",
+    "upkeepUrl": "https://www.premiumtimesng.com/news/more-news/868071-nelfund-says-students-upkeep-allowance-remains-n20000.html",
+    "covers": [
+      { "text": "Institutional charges set by your school. NELFUND pays these directly to the institution; the amount depends on each institution's charges.", "url": "https://nelf.gov.ng/faq" },
+      { "text": "Optional upkeep allowance, paid to you monthly: ₦20,000 a month per NELFUND's statement of 31 March 2026. You must request upkeep together with institutional charges when you apply.", "url": "https://www.premiumtimesng.com/news/more-news/868071-nelfund-says-students-upkeep-allowance-remains-n20000.html" },
+      { "text": "The 2024 Act widened the loan from tuition only to 'tuition and other fees payable to the school as well as maintenance allowance payable to the student'.", "url": "https://statehouse.gov.ng/in-detail-the-student-loan-access-to-higher-education-act-2024/" },
+      { "text": "NELFUND's FAQ says there is zero interest and no payment is required before disbursement, which is within 30 days of approval. Note: the 2024 Act no longer contains the 2023 Act's interest-free clause and refers to repaying 'the loan and all charges', so check the official site for any charges.", "url": "https://nelf.gov.ng/faq" }
+    ],
+    "checklist": [
+      { "text": "Nigerian citizen", "note": "Required by the Act. The portal asks you to confirm citizenship." },
+      { "text": "Admitted to a public tertiary institution (federal or state university, polytechnic, college of education, or a vocational school)", "note": "Private universities are not covered. NELFUND's FAQ says the first phase was federal institutions only; check that your school is on the portal." },
+      { "text": "Your school has uploaded your record to NELFUND's student verification system", "note": "Ask your school's NELFUND desk or student affairs office if the portal cannot find you." },
+      { "text": "JAMB registration number", "note": "NELFUND's FAQ: as long as you have a JAMB number you can apply." },
+      { "text": "Matriculation or admission number", "note": "Your proof of admission should show your name, date of birth, JAMB number and matric number." },
+      { "text": "NIN (National Identification Number)", "note": "Listed by NELFUND as a required detail." },
+      { "text": "BVN and a bank account in your name", "note": "Needed for verification and for upkeep payments." },
+      { "text": "Scanned admission letter (compulsory for new students)", "note": "A student ID card upload is optional." },
+      { "text": "Not previously given a Federal Government loan or scholarship", "note": "The 2024 Act disqualifies beneficiaries of other Federal Government loan or scholarship schemes (per PLAC's analysis). Check before combining with federal awards." },
+      { "text": "No disqualifying record", "note": "NELFUND can refuse applicants with a proven loan default, fake documents or exam-malpractice dismissal, or convictions for fraud, drugs, cultism or dishonesty offences." },
+      { "text": "Apply again every session", "note": "NELFUND's FAQ says the loan is applied for every academic session. No guarantor is needed and there is no age limit." }
+    ],
+    "repaymentTerms": [
+      { "text": "Repayment is due 2 years after you complete NYSC (or are exempted).", "url": "https://nelf.gov.ng/faq" },
+      { "text": "Employed: up to 10% of your salary is deducted at source by your employer. The Act says deductions must not exceed 10% of gross income; NELFUND's FAQ says 10%.", "url": "https://placng.org/i/wp-content/uploads/2024/04/Students-Loans-Access-to-Higher-Education-Repeal-And-Re-Enactment-Act-2024.pdf" },
+      { "text": "Self-employed: remit 10% of your monthly profit to the Fund. You may pay more, or repay early.", "url": "https://nelf.gov.ng/faq" },
+      { "text": "No job 2 years after NYSC: notify NELFUND by sworn court affidavit every 3 months.", "url": "https://nelf.gov.ng/faq" },
+      { "text": "Employers must check new staff's loan status with NELFUND; the Board can exempt repayment for death, hardship or equity reasons.", "url": "https://placng.org/i/wp-content/uploads/2024/04/Students-Loans-Access-to-Higher-Education-Repeal-And-Re-Enactment-Act-2024.pdf" },
+      { "text": "Deliberate default can lead to penalties, legal action and damage to your credit score.", "url": "https://nelf.gov.ng/faq" }
+    ]
+  },
+  "feeExamples": [
+    { "school": "University of Lagos (UNILAG)", "type": "federal", "session": "2023/2024", "amount": "new students ₦116,325 (no lab) or ₦166,325 (lab/studio); returning ₦80,750 to ₦170,250; plus ₦15,000 utility", "covers": "Obligatory charges after the September 2023 review; tuition itself is free at federal universities. Hostel extra (₦43,000 at Akoka/Yaba).", "url": "https://unilag.edu.ng/?p=26476", "confidence": "official" },
+    { "school": "Obafemi Awolowo University (OAU)", "type": "federal", "session": "2023/2024", "amount": "new students ₦131,000 to ₦164,000; returning ₦76,000 to ₦109,000", "covers": "Revised sundry charges reported by Nairametrics (press, not the official schedule).", "url": "https://nairametrics.com/2023/09/26/oau-slashes-tuition-fees-amid-students-protest", "confidence": "press" },
+    { "school": "Lagos State University (LASU)", "type": "state", "session": "2024/2025", "amount": "freshers ₦58,048 (stream 1) or ₦151,000 (stream 2); returning ₦25,000", "covers": "Press report (Legit.ng, Jan 2025). Other sites give different figures, so check LASU's portal.", "url": "https://www.legit.ng/education/1634588-lasu-school-fees-freshers-returning-students-how-pay", "confidence": "press, unconfirmed" },
+    { "school": "Covenant University", "type": "private", "session": "2025/2026", "amount": "about ₦1.71M to ₦2.01M per session", "covers": "Press compilation of published fees (Nairametrics). Includes tuition, exams, ICT, medical and registration.", "url": "https://nairametrics.com/2026/06/05/top-10-most-expensive-private-universities-in-nigeria-for-2025-2026/", "confidence": "press" },
+    { "school": "Babcock University", "type": "private", "session": "2025/2026", "amount": "about ₦813,000 to ₦2.0M tuition per session", "covers": "Press compilation (Nairametrics). Feeding and accommodation are extra.", "url": "https://nairametrics.com/2026/06/05/top-10-most-expensive-private-universities-in-nigeria-for-2025-2026/", "confidence": "press" }
+  ],
+  "sources": [
+    { "title": "NELFUND official site", "url": "https://nelf.gov.ng/", "checked": "2026-12-29" },
+    { "title": "NELFUND FAQ (read from the site's FAQ data, entries dated 4 Apr 2025 and 2 Jun 2025)", "url": "https://nelf.gov.ng/faq", "checked": "2026-12-29" },
+    { "title": "NELFUND application portal", "url": "https://portal.nelf.gov.ng/auth/login", "checked": "2026-12-29" },
+    { "title": "State House: In Detail, The Student Loan (Access to Higher Education) Act, 2024 (4 Apr 2024)", "url": "https://statehouse.gov.ng/in-detail-the-student-loan-access-to-higher-education-act-2024/", "checked": "2026-12-29" },
+    { "title": "PLAC bill analysis of the Students Loans (Access to Higher Education) (Repeal and Re-Enactment) Act, 2024 (Apr 2024)", "url": "https://placng.org/i/wp-content/uploads/2024/04/Students-Loans-Access-to-Higher-Education-Repeal-And-Re-Enactment-Act-2024.pdf", "checked": "2026-12-29" },
+    { "title": "Premium Times: NELFUND says upkeep allowance remains ₦20,000 (31 Mar 2026)", "url": "https://www.premiumtimesng.com/news/more-news/868071-nelfund-says-students-upkeep-allowance-remains-n20000.html", "checked": "2026-12-29" },
+    { "title": "UNILAG: Management and students reach consensus on fees (Sep 2023)", "url": "https://unilag.edu.ng/?p=26476", "checked": "2026-12-29" }
+  ]
+}

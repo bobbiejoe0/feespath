@@ -1,0 +1,52 @@
+DEVPOST SUBMISSION DRAFT: FEESPATH
+Fill in everything in [brackets] truthfully before pasting. Division: College+
+
+PROJECT NAME
+FeesPath
+
+TAGLINE
+A semester-by-semester plan for paying for university in Nigeria, covering NELFUND loans, scholarships, family money and part-time work, with every fact linked to an official source.
+
+INSPIRATION
+Every session, Nigerian students have to piece together how to pay institutional charges and living costs. The Federal Government student loan (NELFUND) has changed since the Student Loans (Access to Higher Education) Act 2024. Scholarships open and close in different months. Most students only find out they are short when the fees are due. [Add one true sentence about your own or a friend's experience at your university.]
+
+WHAT IT DOES
+1. Semester plan: enter school type (federal, state or private), course length, fees, living costs, family contribution, savings and part-time income. FeesPath builds a semester-by-semester plan and shows the exact semester where the money runs out.
+2. NELFUND: shows what the loan covers (institutional charges paid directly to the school, plus an optional upkeep allowance), an eligibility and application checklist, the official apply link and the repayment terms (repayment starts two years after NYSC, with at most 10 percent of salary deducted). The repayment estimate is labelled as an estimate and lists its assumptions. Private university students see why the loan does not apply to them.
+3. Scholarship matcher: a short list checked by hand against official pages (NLNG, MTN Foundation, NNPC/TotalEnergies, NNPC/SNEPCo, NNPC/Chevron, Federal Scholarship Board and others). It is filtered by course, year and state, and every card shows its status, official link and last verified date.
+4. Compare options: adds family money, savings, part-time work, NELFUND and scholarships one at a time, so students can see what each option is worth and how much they would owe.
+5. Print, save as PDF, copy as text or share a link. The data stays in the browser.
+6. For students considering US colleges, an optional section uses the GradBuddy Plan API to build a US loan plan.
+7. An optional AI helper answers plain-language questions about the plan, with demo mode when no key is set.
+
+HOW WE BUILT IT
+Plain HTML, CSS and JavaScript with no framework and no build step, so it loads quickly on low-cost phones. The maths lives in one module of pure functions (plan, repayment estimate, comparison, matcher, share link encoding), covered by 17 unit tests using Node's built-in test runner. Facts and scholarships are JSON files where every entry carries a source URL and a last verified date. The AI helper is a Cloudflare Pages Function. The Groq API key stays on the server, the function only accepts requests from the site itself and receives only plan totals. The GradBuddy Plan API is called from the browser because it needs no key and allows cross-origin requests. The chart colours come from a palette checked for colour-blind readers, and the compare view also has a table version. The site has no trackers, accounts or web fonts.
+
+USE OF AI
+I used Claude Code (Anthropic) as a coding assistant to help research sources, write and refactor the code, write unit tests and take screenshots. I chose the problem and the features, reviewed the facts against the official pages and tested the app. [Describe one or two concrete things you decided, changed or fixed yourself.] The in-app helper uses a Groq-hosted open model, is labelled as AI, and tells students to confirm figures on official sites.
+
+CHALLENGES
+The NELFUND website loads its content with JavaScript, so I had to find its FAQ data source to cite it directly. Sources disagree on some points. The NELFUND FAQ says the loan has zero interest, but the 2024 Act refers to repaying the loan and all charges. Fee figures vary between sites. I chose to show the official wording, label press figures as press, and leave out anything I could not trace to a source.
+
+ACCOMPLISHMENTS
+Every fact in the app links to its source. The repayment estimate is honest about its assumptions. The whole app runs in the browser and collects no personal data.
+
+WHAT WE LEARNED
+[Write one or two true sentences, for example about student loan law, writing testable pure functions, or designing for low-end phones.]
+
+WHAT'S NEXT
+More state bursaries, alerts when scholarship windows open, Yoruba, Hausa and Igbo translations, and updating the facts each session with help from student unions.
+
+BUILT WITH
+html, css, javascript, node.js, cloudflare-pages, groq, gradbuddy-api
+
+TEAM
+[Your full name], solo, College+ division
+
+LINKS
+GitHub: [public repo URL]
+Live demo: [Cloudflare Pages URL]
+Video: [YouTube or Vimeo URL]
+
+PRIOR WORK
+None. FeesPath was started during Cosmo Hacks 2026; the first commit is dated 29 December 2026.

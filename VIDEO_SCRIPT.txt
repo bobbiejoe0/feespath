@@ -1,0 +1,39 @@
+FEESPATH DEMO VIDEO SCRIPT (target 2 minutes 30 seconds, hard limit 3 minutes)
+
+Record on a phone sized browser window (about 375 to 420 px wide) or real phone, with the deployed site open. Speak slowly. Words in [brackets] are for you to fill in truthfully or change.
+
+0:00 to 0:10  OPENING (must come first to qualify for prizes)
+Say: "This is FeesPath, my entry in the College+ division of Cosmo Hacks 2026. I'm [your name], a computer science student at [your university]."
+Show: the FeesPath home screen.
+
+0:10 to 0:30  THE PROBLEM
+Say: "Every new session, students like me in Nigeria have to work out how to pay fees and living costs. The information is scattered. The federal student loan, NELFUND, has its own rules. Scholarships open and close at different times. Most of us only find out we're short when the fees are due. [Optional true personal line, for example something you or a friend went through.]"
+Show: scroll past the disclaimer slowly so it can be read.
+
+0:30 to 1:05  BUILDING A PLAN
+Say: "I enter my school type, course length, fees per session and living costs. Then I add what my family can give, my savings and part-time income."
+Do: press Try an example, or type values. Untick NELFUND first. Press Build my plan.
+Say: "FeesPath splits every session into semesters, grows fees each year and tells me the exact semester where the money runs out. Here I'm short from year [X]."
+Show: the red verdict line and the semester table.
+
+1:05 to 1:40  NELFUND
+Do: tick Include a NELFUND loan.
+Say: "Because this is a federal school, I can add a NELFUND loan. It pays institutional charges directly to the school, plus an upkeep allowance. FeesPath shows the official apply link, an eligibility checklist and the repayment terms in the 2024 Act. Repayment starts two years after NYSC, and at most 10 percent of salary is deducted. The repayment estimate is clearly labelled as an estimate and lists its assumptions."
+Show: the checklist, then the estimate box with borrowed amount, first deduction and years to repay.
+Optional: switch to Private and show the loan drop out with the explanation.
+
+1:40 to 2:00  SCHOLARSHIPS AND COMPARE
+Say: "The scholarship matcher filters a short list I checked by hand against official pages, by course, year and state. Every card shows its status, the official link and when it was last verified."
+Show: a matching card, then the Compare section.
+Say: "Compare adds each source one at a time, so I can see what a loan or a scholarship is actually worth and what I'd owe after school."
+
+2:00 to 2:15  SHARE AND US COLLEGES
+Say: "I can print the plan, save it as a PDF or copy a share link. Nothing goes to a server. For students looking at US colleges, FeesPath also calls the GradBuddy Plan API to build a US loan plan."
+Show: Print preview briefly, then the GradBuddy result card.
+
+2:15 to 2:45  HOW I BUILT IT AND AI USE
+Say: "It's plain HTML, CSS and JavaScript, with no framework, so it loads fast on cheap phones. All the maths is in one module of pure functions, with 17 unit tests run by Node's built-in test runner. The facts live in JSON files, each with a source link. The optional AI helper runs through a Cloudflare Pages Function, so the API key never reaches the browser, and it falls back to a demo mode. I used Claude Code as a coding assistant for research, code and tests, and I checked the facts and the logic myself. [Say one specific thing you changed or decided yourself.]"
+Show: the terminal running npm test with 17 passing, and the GitHub repo.
+
+2:45 to 2:55  CLOSE
+Say: "FeesPath turns 'I hope I can pay' into a plan. Thanks for watching."

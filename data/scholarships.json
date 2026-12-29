@@ -1,0 +1,116 @@
+[
+  {
+    "id": "nlng-ugss",
+    "name": "Nigeria LNG Undergraduate Scholarship Scheme (UGSS)",
+    "provider": "Nigeria LNG Limited",
+    "who": "First-year full-time students at a federal or state university in Nigeria; 2026 UTME score of 200 or more, five O-level credits including Maths and English in one sitting, aged 16 to 25. An online test follows.",
+    "amount": "Not stated on the official portal; check it",
+    "status": "Open for 2026/2027 until 31 Dec 2026, 11:59pm WAT (per the official portal)",
+    "url": "https://nlngscholarships.smapply.io/prog/ugss",
+    "lastVerified": "2026-12-29",
+    "eligibility": { "schoolTypes": ["federal", "state"], "courses": ["any"], "minYear": 1, "maxYear": 1 }
+  },
+  {
+    "id": "mtn-sts",
+    "name": "MTN Foundation Science and Technology Scholarship (MTN STS)",
+    "provider": "MTN Foundation",
+    "who": "300 level students in science and technology courses at Nigerian public universities, polytechnics and colleges of education.",
+    "amount": "₦300,000 a year until graduation, subject to grade and upskilling requirements (400 awards in 2026)",
+    "status": "2026 round closed. It usually opens around April to May; check the official page",
+    "url": "https://www.mtn.ng/scholarships/",
+    "lastVerified": "2026-12-29",
+    "eligibility": { "schoolTypes": ["federal", "state"], "courses": ["engineering", "geosciences", "science", "medicine", "computing", "agriculture"], "minYear": 3, "maxYear": 3 }
+  },
+  {
+    "id": "mtn-sbs",
+    "name": "MTN Foundation Scholarship for Blind Students (MTN SBS)",
+    "provider": "MTN Foundation",
+    "who": "Blind students in 200 and 300 level at Nigerian public universities, polytechnics and colleges of education, any course.",
+    "amount": "₦300,000 a year until graduation, subject to academic standards (100 awards)",
+    "status": "Check the official page for the next window",
+    "url": "https://www.mtn.ng/scholarships/",
+    "lastVerified": "2026-12-29",
+    "note": "Only for blind students",
+    "eligibility": { "schoolTypes": ["federal", "state"], "courses": ["any"], "minYear": 2, "maxYear": 3 }
+  },
+  {
+    "id": "nmss",
+    "name": "NNPC Limited/TotalEnergies National Merit Scholarship (NMSS)",
+    "provider": "NNPC Limited and TotalEnergies",
+    "who": "100 or 200 level full-time students at NUC-accredited universities, any course; UTME 200 or more, and CGPA 2.5/5 or more for 200 level.",
+    "amount": "Annual grant until graduation (amount not stated on the official page)",
+    "status": "2026/2027 window ran 10 Nov to 16 Dec 2026 and is closed. Watch for the next round",
+    "url": "https://csr-ngscholarship.totalenergies.com/scholarships/nmss",
+    "lastVerified": "2026-12-29",
+    "eligibility": { "courses": ["any"], "minYear": 1, "maxYear": 2 }
+  },
+  {
+    "id": "snepco",
+    "name": "NNPC/SNEPCo National University Scholarship",
+    "provider": "NNPC Limited and Shell Nigeria Exploration and Production Company",
+    "who": "Nigerian undergraduates from 2nd year in NUC-accredited courses at public universities. Selection includes a proctored computer-based test.",
+    "amount": "Yearly grant (amount not stated on the official page)",
+    "status": "2026 round closed on 30 Nov 2026. Watch for the next round",
+    "url": "https://candidate.scholastica.ng/schemes/NNPCLTDSNEPCo26",
+    "lastVerified": "2026-12-29",
+    "eligibility": { "schoolTypes": ["federal", "state"], "courses": ["any"], "minYear": 2 }
+  },
+  {
+    "id": "cnl",
+    "name": "NNPC/Chevron (CNL) JV National University Scholarship",
+    "provider": "NNPC/Chevron Nigeria Limited joint venture",
+    "who": "Nigerian undergraduates, including a category for blind or visually impaired students. Selection uses a CBT and academic record. You cannot also apply for the Agbami scholarship.",
+    "amount": "Not stated on the official page",
+    "status": "2026 round closed on 30 Jun 2026. Watch for the next round",
+    "url": "https://candidate.scholastica.ng/schemes/2026CNLawards",
+    "lastVerified": "2026-12-29",
+    "eligibility": { "courses": ["any"], "minYear": 2 }
+  },
+  {
+    "id": "fsb",
+    "name": "Federal Scholarship Board: Nigeria Award",
+    "provider": "Federal Ministry of Education",
+    "who": "Nigerian students in federal and state institutions. The ministry says awards rose by 50%, new polytechnic and STEM categories were added, and 5% of awards are reserved for students with disabilities.",
+    "amount": "Not stated on the official page; check it",
+    "status": "Status unknown for 2026/2027; check the official site",
+    "url": "https://education.gov.ng/federal-scholarships/",
+    "lastVerified": "2026-12-29",
+    "note": "A federal scholarship may affect NELFUND eligibility; check both",
+    "eligibility": { "schoolTypes": ["federal", "state"], "courses": ["any"], "minYear": 2 }
+  },
+  {
+    "id": "ptdf",
+    "name": "PTDF In-Country Scholarship Scheme",
+    "provider": "Petroleum Technology Development Fund",
+    "who": "Mostly postgraduate. Its undergraduate track is reported to be for 2nd-year students at public universities in oil and gas related or engineering courses (check the portal).",
+    "amount": "Check the official portal",
+    "status": "2026/2027 window reported closed (Apr to May 2026); check the official portal",
+    "url": "https://scholarship.ptdf.gov.ng",
+    "lastVerified": "2026-12-29",
+    "note": "Undergraduate details come from press reports",
+    "eligibility": { "schoolTypes": ["federal", "state"], "courses": ["engineering", "geosciences", "science"], "minYear": 2, "maxYear": 2 }
+  },
+  {
+    "id": "jim-ovia",
+    "name": "Jim Ovia Foundation Scholarship",
+    "provider": "Jim Ovia Foundation",
+    "who": "Nigerian students; see the foundation's site for the current categories and rules.",
+    "amount": "Check the official site",
+    "status": "The official site says the 2026 cycle is closed",
+    "url": "https://jimoviafoundation.org",
+    "lastVerified": "2026-12-29",
+    "eligibility": { "courses": ["any"] }
+  },
+  {
+    "id": "lagos-lssb",
+    "name": "Lagos State Scholarship Board: Bursary and Scholarship Awards",
+    "provider": "Lagos State Government",
+    "who": "Lagos State indigenes in recognised tertiary institutions. Details such as CGPA cut-offs and amounts are reported differently by different sites.",
+    "amount": "Check the official site",
+    "status": "Status unknown for 2026/2027; check the official site",
+    "url": "https://lagosscholarship.org/",
+    "lastVerified": "2026-12-29",
+    "note": "Other states run their own bursary boards; ask your state's ministry of education",
+    "eligibility": { "courses": ["any"], "states": ["Lagos"] }
+  }
+]

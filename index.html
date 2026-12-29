@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FeesPath</title>
+  <meta name="description" content="Plan how to pay for university in Nigeria: a semester-by-semester funding plan, NELFUND checklist and repayment estimate, and a sourced scholarship matcher. Runs in your browser.">
+  <meta name="theme-color" content="#0f5132">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="./" aria-label="FeesPath home">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 22 L14 14 L18 18 L24 9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>FeesPath</span>
+      </a>
+      <nav aria-label="Sections" class="jump">
+        <a href="#details">Details</a>
+        <a href="#plan">Plan</a>
+        <a href="#nelfund">NELFUND</a>
+        <a href="#scholarships">Scholarships</a>
+        <a href="#compare">Compare</a>
+        <a href="#us">US colleges</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">How will you pay for university?</h1>
+      <p class="lede">Enter your fees and what your family can afford. FeesPath builds a semester-by-semester plan, shows where the money runs out, and walks you through NELFUND, scholarships and part-time work.</p>
+      <p class="disclaimer" role="note"><strong>Guidance, not financial advice.</strong> Every figure here is an estimate from what you type. Rules, amounts and deadlines change, so check the official site linked beside each fact before you decide or apply. Your numbers stay in this browser.</p>
+    </section>
+
+    <!-- 1. DETAILS -->
+    <section id="details" class="card" aria-labelledby="details-title">
+      <h2 id="details-title"><span class="step">1</span> Your details</h2>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>School</legend>
+          <div class="seg" role="radiogroup" aria-label="School type">
+            <label><input type="radio" name="schoolType" value="federal" checked> Federal</label>
+            <label><input type="radio" name="schoolType" value="state"> State</label>
+            <label><input type="radio" name="schoolType" value="private"> Private</label>
+          </div>
+          <p class="hint" id="schooltype-hint"></p>
+          <div class="grid2">
+            <label class="field">Course length (years)
+              <input name="years" type="number" inputmode="numeric" min="1" max="7" value="4" required>
+            </label>
+            <label class="field">Fees per session (₦)
+              <input name="annualFees" type="text" inputmode="numeric" autocomplete="off" placeholder="e.g. 150,000" aria-describedby="fees-hint">
+            </label>
+          </div>
+          <p class="hint" id="fees-hint">Use your school's official fee schedule: acceptance, registration, tuition or other charges for one session. <button type="button" class="linkish" id="show-fee-examples">See example ranges</button></p>
+          <div id="fee-examples" class="examples" hidden></div>
+          <div class="grid2">
+            <label class="field">Living costs per session (₦)
+              <input name="annualLiving" type="text" inputmode="numeric" autocomplete="off" placeholder="rent, food, books, transport">
+            </label>
+            <label class="field">Yearly fee increase (%)
+              <input name="feeGrowthPct" type="number" inputmode="decimal" min="0" max="100" step="1" value="0">
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Money you have</legend>
+          <div class="grid2">
+            <label class="field">Family contribution per session (₦)
+              <input name="familyPerYear" type="text" inputmode="numeric" autocomplete="off">
+            </label>
+            <label class="field">Savings today (₦)
+              <input name="savings" type="text" inputmode="numeric" autocomplete="off">
+            </label>
+            <label class="field">Part-time income per month (₦)
+              <input name="partTimeMonthly" type="text" inputmode="numeric" autocomplete="off">
+            </label>
+            <label class="field">Scholarship per session (₦)
+              <input name="scholarshipPerYear" type="text" inputmode="numeric" autocomplete="off" aria-describedby="sch-hint">
+            </label>
+          </div>
+          <p class="hint" id="sch-hint">Only count a scholarship you have actually been awarded. Use the matcher below to find ones to apply for.</p>
+        </fieldset>
+
+        <fieldset id="nelfund-fields">
+          <legend>NELFUND student loan</legend>
+          <label class="check"><input type="checkbox" name="useNelfund"> Include a NELFUND loan in my plan</label>
+          <label class="check"><input type="checkbox" name="nelfundCoversFees" checked> Loan pays my institutional charges</label>
+          <label class="field">Upkeep from NELFUND per month (₦)
+            <input name="nelfundUpkeepMonthly" type="text" inputmode="numeric" autocomplete="off" aria-describedby="upkeep-hint">
+          </label>
+          <p class="hint" id="upkeep-hint"></p>
+        </fieldset>
+
+        <fieldset>
+          <legend>For the scholarship matcher</legend>
+          <div class="grid2">
+            <label class="field">Course area
+              <select name="courseArea">
+                <option value="any">Any / not sure</option>
+                <option value="engineering">Engineering</option>
+                <option value="geosciences">Geosciences / geology</option>
+                <option value="science">Sciences</option>
+                <option value="medicine">Medicine / health</option>
+                <option value="computing">Computing / ICT</option>
+                <option value="law">Law</option>
+                <option value="social">Social sciences / management</option>
+                <option value="arts">Arts / humanities</option>
+                <option value="education">Education</option>
+                <option value="agriculture">Agriculture</option>
+              </select>
+            </label>
+            <label class="field">State of origin
+              <select name="state" id="state-select"><option value="">Not sure / prefer not to say</option></select>
+            </label>
+            <label class="field">Year of study
+              <input name="yearOfStudy" type="number" inputmode="numeric" min="1" max="7" value="1">
+            </label>
+            <label class="field">Expected first salary per month (₦)
+              <input name="monthlySalary" type="text" inputmode="numeric" autocomplete="off" placeholder="for the repayment estimate">
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Build my plan</button>
+          <button type="button" class="btn" id="load-example">Try an example</button>
+          <button type="reset" class="btn ghost">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- 2. PLAN -->
+    <section id="plan" class="card" aria-labelledby="plan-title">
+      <h2 id="plan-title"><span class="step">2</span> Your semester plan</h2>
+      <div id="plan-out" aria-live="polite"><p class="empty">Fill in your details and press <em>Build my plan</em>.</p></div>
+    </section>
+
+    <!-- 3. NELFUND -->
+    <section id="nelfund" class="card" aria-labelledby="nelfund-title">
+      <h2 id="nelfund-title"><span class="step">3</span> NELFUND student loan</h2>
+      <div id="nelfund-out"></div>
+    </section>
+
+    <!-- 4. SCHOLARSHIPS -->
+    <section id="scholarships" class="card" aria-labelledby="sch-title">
+      <h2 id="sch-title"><span class="step">4</span> Scholarships to look at</h2>
+      <p class="hint">A short, hand-checked list. Each card links to the official page and shows when we last checked it. Schemes open and close every year, so confirm on the official site.</p>
+      <div id="sch-out" aria-live="polite"></div>
+    </section>
+
+    <!-- 5. COMPARE -->
+    <section id="compare" class="card" aria-labelledby="cmp-title">
+      <h2 id="cmp-title"><span class="step">5</span> Compare your options</h2>
+      <p class="hint">Each row adds one more source of money to the row above it, so you can see what each option is worth to you over the whole course.</p>
+      <div id="compare-out" aria-live="polite"><p class="empty">Build a plan first.</p></div>
+    </section>
+
+    <!-- 6. SHARE -->
+    <section id="share" class="card" aria-labelledby="share-title">
+      <h2 id="share-title"><span class="step">6</span> Save, print or share</h2>
+      <p class="hint">Saving keeps your plan only in this browser. A share link carries your numbers inside the link itself, so only send it to people you trust.</p>
+      <div class="actions">
+        <button type="button" class="btn" id="save-plan">Save on this device</button>
+        <button type="button" class="btn" id="print-plan">Print / save as PDF</button>
+        <button type="button" class="btn" id="share-plan">Copy share link</button>
+        <button type="button" class="btn" id="copy-text">Copy as text</button>
+        <button type="button" class="btn ghost" id="forget-plan">Forget saved plan</button>
+      </div>
+      <p id="share-status" class="status" role="status"></p>
+    </section>
+
+    <!-- AI helper -->
+    <section id="ask" class="card" aria-labelledby="ask-title">
+      <h2 id="ask-title">Ask about your plan <span class="badge">beta</span></h2>
+      <p class="hint">Ask a question in plain words, for example "What should I do first if my gap starts in year 2?" Answers are general guidance from an AI model and can be wrong. Only a short summary of your plan totals is sent, never your name.</p>
+      <form id="ask-form" class="ask">
+        <label class="field">Your question
+          <textarea name="q" rows="2" maxlength="400" required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Ask</button>
+      </form>
+      <div id="ask-out" aria-live="polite"></div>
+    </section>
+
+    <!-- US / GradBuddy -->
+    <section id="us" class="card" aria-labelledby="us-title">
+      <h2 id="us-title">Planning a US college instead?</h2>
+      <p class="hint">This part uses the free <a href="https://uat.gradbuddy.io/developers" rel="noopener" target="_blank">GradBuddy Plan API</a>, which covers US colleges and US federal student loans. It assumes a US home state, so it fits US residents, not international students. Picking a state or college loads public lists from GradBuddy; your family income is sent only when you press the button, and GradBuddy says it stores nothing about the student.</p>
+      <form id="us-form" novalidate>
+        <div class="grid2">
+          <label class="field">Home state
+            <select name="usState" id="us-state" required></select>
+          </label>
+          <label class="field">College
+            <select name="college" id="us-college" disabled required><option value="">Pick a state first</option></select>
+          </label>
+          <label class="field">Major
+            <select name="major" id="us-major" disabled required><option value="">Pick a college first</option></select>
+          </label>
+          <label class="field">Family income per year (US$)
+            <input name="familyIncome" type="text" inputmode="numeric" required>
+          </label>
+        </div>
+        <div class="actions"><button type="submit" class="btn primary">Get US plan from GradBuddy</button></div>
+      </form>
+      <div id="us-out" aria-live="polite"></div>
+    </section>
+
+    <section class="card sources" aria-labelledby="src-title">
+      <h2 id="src-title">Where these facts come from</h2>
+      <div id="sources-out"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><strong>FeesPath</strong> is guidance, not financial advice. Built for Cosmo Hacks 2026. No trackers, no accounts; your plan stays in your browser unless you share it.</p>
+      <p><a href="https://github.com/bobbiejoe0/feespath" rel="noopener">Source code</a></p>
+    </div>
+  </footer>
+</body>
+</html>
